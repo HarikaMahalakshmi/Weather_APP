@@ -1,0 +1,53 @@
+#box{
+    margin-top:30px;
+    margin-left:250px;
+    width: fit-content;
+    height: fit-content;
+    padding:20px;
+    border-radius: 5px;
+    box-shadow: 7px 7px 7px 7px rgba(194, 188, 188, 0.75);
+-webkit-box-shadow: 7px 7px 7px 7px rgba(194, 188, 188, 0.75);
+-moz-box-shadow: 7px 7px 7px 7px rgba(194, 188, 188, 0.75);
+    background-color:white(156, 217, 239);
+    color:#1e90ff;
+    align-self:center;
+    justify-content: center;
+    align-items: center;
+}
+#weatherForm{
+    align-self:center;
+    align-items:center;
+    justify-content: center;
+}
+#city{
+    border-radius: 5px;
+    border:1px solid gray;
+    background-color: rgb(245, 242, 242);
+    color:black;
+    padding: 8px;
+}
+#search{
+    background-color: #1e90ff;
+    border-radius: 5px;
+    border: None;
+    color:white;
+    padding: 8px;
+}
+.temp-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Optional: Aligns items vertically centered */
+    padding: 16px;
+}
+#pic{
+    display: flex;
+    justify-content: center;
+}
+#Big{
+    display:flexbox;
+    justify-content: center;
+}
+.weather, .desc, #result{
+    align-items: center;
+    justify-content: center;
+}
